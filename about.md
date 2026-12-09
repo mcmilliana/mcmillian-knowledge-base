@@ -1,6 +1,6 @@
 # Hey, I'm AJ! 
 
- I'm a **Retired Air Force veteran** from Moss Point, MS. I'm pursuing my degree in **Computer Applications** with a minor in **Psychology**—figuring out how software works, and how the people using it think.
+ I'm a **Retired Air Force veteran** from Moss Point, MS. I'm currently pursuing my degree in **Computer Applications** with a minor in **Psychology**—figuring out how software works, and how the people using it think.
 
 ### About Me
 

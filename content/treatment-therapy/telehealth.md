@@ -1,0 +1,3 @@
+# Telehealth
+
+- Telehealth gives a patient the option to talk to a therapist from the comfort of their home to talk to a therapist through smartphone, laptop, or tablet. Some patients who do not like to leave home due to issues such as [[anxiety disorders]] often prefer this method of treatment. Though sometimes they may be required to come in occasionally for face to face treatment for a therapist to physically lay eyes on the individual.
